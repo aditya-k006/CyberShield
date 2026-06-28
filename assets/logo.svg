@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+
+    <linearGradient id="shieldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8F4FF"></stop>
+      <stop offset="50%" stop-color="#3CCBFF"></stop>
+      <stop offset="100%" stop-color="#008CFF"></stop>
+    </linearGradient>
+
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F2B52"></stop>
+      <stop offset="100%" stop-color="#081120"></stop>
+    </linearGradient>
+
+    <linearGradient id="lockFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FBFF"></stop>
+      <stop offset="100%" stop-color="#9FD8FF"></stop>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+
+  </defs>
+
+  <!-- Shield -->
+
+  <path d="M256 30
+         L410 85
+         V210
+         C410 320 340 410 256 470
+         C172 410 102 320 102 210
+         V85
+         Z" fill="url(#shieldFill)" stroke="url(#shieldBorder)" stroke-width="14" filter="url(#glow)"></path>
+
+  <!-- Circuit Lines -->
+
+  <g stroke="#1EC8FF" stroke-width="6" stroke-linecap="round">
+
+    <line x1="180" y1="160" x2="120" y2="120"></line>
+    <circle cx="110" cy="114" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="180" y1="205" x2="110" y2="205"></line>
+    <circle cx="96" cy="205" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="180" y1="250" x2="120" y2="290"></line>
+    <circle cx="110" cy="298" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="332" y1="160" x2="392" y2="120"></line>
+    <circle cx="402" cy="114" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="332" y1="205" x2="402" y2="205"></line>
+    <circle cx="416" cy="205" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="332" y1="250" x2="392" y2="290"></line>
+    <circle cx="402" cy="298" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="256" y1="110" x2="256" y2="80"></line>
+    <circle cx="256" cy="65" r="7" fill="#1EC8FF"></circle>
+
+    <line x1="256" y1="340" x2="256" y2="395"></line>
+    <circle cx="256" cy="410" r="7" fill="#1EC8FF"></circle>
+
+  </g>
+
+  <!-- Lock -->
+
+  <path d="M205 185
+         V155
+         C205 125 228 102 256 102
+         C284 102 307 125 307 155
+         V185" fill="none" stroke="url(#lockFill)" stroke-width="16" stroke-linecap="round"></path>
+
+  <rect x="178" y="182" width="156" height="120" rx="22" fill="url(#lockFill)" stroke="#C9F0FF" stroke-width="3"></rect>
+
+  <circle cx="256" cy="230" r="13" fill="#081120"></circle>
+
+  <rect x="250" y="230" width="12" height="34" rx="6" fill="#081120"></rect>
+
+</svg>

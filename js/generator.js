@@ -264,8 +264,8 @@ copyBtn.addEventListener("click", async ()=>{
    GENERATE ON PAGE LOAD
 ============================= */
 
-window.addEventListener("load",()=>{
+//window.addEventListener("load",()=>{
 
-    generatePassword();
+    //generatePassword();
 
-});
+//});

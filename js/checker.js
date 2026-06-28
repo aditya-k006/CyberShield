@@ -79,6 +79,36 @@ function analyzePassword(){
 
     const password = passwordInput.value;
 
+    if(password.length === 0){
+
+    strengthBar.style.width = "0%";
+
+    strengthText.textContent = "—";
+
+    scoreText.textContent = "0 / 100";
+
+    entropyText.textContent = "0 bits";
+
+    crackTimeText.textContent = "—";
+
+    updateChecklist(
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+    );
+
+    updateSuggestions([
+        "Start typing your password to analyze its security."
+    ]);
+
+    return;
+
+}
+
     let score = 0;
 
     let suggestions = [];
@@ -578,4 +608,28 @@ function getStrengthColor(score){
    INITIALIZE
 ============================= */
 
-analyzePassword();
+passwordInput.value = "";
+
+strengthBar.style.width = "0%";
+
+strengthText.textContent = "—";
+
+scoreText.textContent = "0 / 100";
+
+entropyText.textContent = "0 bits";
+
+crackTimeText.textContent = "—";
+
+updateChecklist(
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+);
+
+updateSuggestions([
+    "Start typing your password to analyze its security."
+]);

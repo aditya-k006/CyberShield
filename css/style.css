@@ -977,3 +977,73 @@ input:focus-visible{
     color:var(--muted);
 
 }
+
+/* ==========================
+   DEVELOPER
+========================== */
+
+.developer{
+
+    margin-top:20px;
+
+}
+
+.developer h3{
+
+    font-size:30px;
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.developer p{
+
+    color:#a5b4c8;
+
+    margin-bottom:25px;
+
+    font-size:18px;
+
+}
+
+/* ==========================
+   SOCIAL LINKS
+========================== */
+
+.social-links{
+
+    display:flex;
+
+    gap:22px;
+
+    align-items:center;
+
+    margin-top:18px;
+
+}
+
+.social-links a{
+
+    text-decoration:none;
+
+}
+
+.social-links i{
+
+    font-size:34px;
+
+    color:#8ea3bc;
+
+    transition:.25s ease;
+
+}
+
+.social-links i:hover{
+
+    color:#00d4ff;
+
+    transform:translateY(-3px);
+
+}
